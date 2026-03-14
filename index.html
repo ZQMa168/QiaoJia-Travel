@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>巧家县文化旅游网 - 金沙江畔 魅力巧家</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif}
+    .container{width:90%;max-width:1200px;margin:0 auto}
+    .navbar{background:#0a4d9c;padding:18px 0;position:sticky;top:0;z-index:99}
+    .navbar .container{display:flex;justify-content:space-between;align-items:center}
+    .logo{color:white}
+    nav a{color:white;margin-left:20px;text-decoration:none;font-size:16px}
+    .banner{height:500px;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.6)),url(https://pic.imgdb.cn/item/6501b1f59415028541f4a11f.jpg);background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
+    .banner h1{font-size:42px;margin-bottom:15px}
+    .banner p{font-size:18px;margin-bottom:25px}
+    .btn{padding:12px 30px;background:#ff7a00;color:white;border:none;border-radius:5px;font-size:18px;cursor:pointer}
+    .section{padding:60px 0}
+    .bg-light{background:#f7f9fc}
+    .title{text-align:center;font-size:30px;margin-bottom:30px}
+    .card-group{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+    .card{width:300px;padding:25px;background:#fff;box-shadow:0 4px 10px rgba(0,0,0,.1);border-radius:10px;text-align:center}
+    .card h3{margin-bottom:10px;color:#0a4d9c}
+    footer{background:#111;color:white;text-align:center;padding:25px 0}
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <h2 class="logo">巧家文旅</h2>
+    <nav>
+      <a href="#home">首页</a>
+      <a href="#scenic">景点</a>
+      <a href="#food">美食</a>
+      <a href="#culture">文化</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="banner">
+  <div class="banner-text">
+    <h1>金沙江畔 · 魅力巧家</h1>
+    <p>滇东北明珠 | 白鹤滩水电站 | 药山国家级自然保护区</p>
+    <button class="btn" onclick="document.getElementById('scenic').scrollIntoView({behavior:'smooth'})">开启巧家之旅</button>
+  </div>
+</section>
+
+<section id="scenic" class="section">
+  <div class="container">
+    <h2 class="title">热门景点</h2>
+    <div class="card-group">
+      <div class="card"><h3>白鹤滩水电站</h3><p>世界第二大水电站，金沙江奇观</p></div>
+      <div class="card"><h3>药山风景区</h3><p>国家级自然保护区，云海仙境</p></div>
+      <div class="card"><h3>金沙江观景带</h3><p>沿江风光，绝美日出日落</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="food" class="section bg-light">
+  <div class="container">
+    <h2 class="title">美食 & 特产</h2>
+    <div class="card-group">
+      <div class="card"><h3>巧家小碗红糖</h3><p>国家地理标志产品，古法手工</p></div>
+      <div class="card"><h3>金沙江鱼</h3><p>江鲜美味，肉质鲜嫩</p></div>
+      <div class="card"><h3>巧家洋芋</h3><p>粉糯香甜，滇东北特色</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="culture" class="section">
+  <div class="container">
+    <h2 class="title">民俗文化</h2>
+    <p style="text-align:center;max-width:800px;margin:auto">苗族、彝族、布依族多元文化，火把节、花山节等传统民俗，风情浓郁。</p>
+  </div>
+</section>
+
+<section id="contact" class="section" style="background:#1f2937;color:white">
+  <div class="container">
+    <h2 class="title">联系我们</h2>
+    <p style="text-align:center">地址：云南省昭通市巧家县</p>
+    <p style="text-align:center">电话：138xxxx8888</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 巧家县文化旅游官网 版权所有</p>
+  </div>
+</footer>
+
+</body>
+</html>
